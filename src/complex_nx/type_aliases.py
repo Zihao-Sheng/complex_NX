@@ -1,0 +1,1 @@
+ColorStyle = str

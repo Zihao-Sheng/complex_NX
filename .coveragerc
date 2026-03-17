@@ -1,0 +1,8 @@
+[run]
+source = complex_nx
+branch = True
+data_file = .artifacts/coverage/.coverage
+
+[report]
+omit =
+    tests/*
